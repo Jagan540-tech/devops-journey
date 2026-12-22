@@ -1,0 +1,11 @@
+route:
+  receiver: default
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 1h
+
+receivers:
+  - name: default
+    # Add a webhook/email/Slack config here if you want real notifications, e.g.:
+    # webhook_configs:
+    #   - url: http://host.docker.internal:5001/alert
