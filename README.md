@@ -115,3 +115,5 @@ Grafana auto-loads the "DevOps Lab Overview" dashboard (CPU, memory, container c
 * Never commit `.env`, `*.tfvars`, `*.tfstate`, `.pem` keys (already in `.gitignore`).
 * The assignment requires your **own** command logs, screenshots, and two real troubleshooting cases. This
   repo gives you the code; the evidence has to come from your own runs.
+
+CI/CD pipeline configured with Jenkins and GitHub webhook.
