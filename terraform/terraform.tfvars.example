@@ -1,0 +1,5 @@
+# cp terraform.tfvars.example terraform.tfvars   (terraform.tfvars is git-ignored)
+aws_region        = "ap-south-1"
+docker_image      = "YOUR_DOCKERHUB_USERNAME/devops-app:latest"
+environment       = "dev"
+allowed_ssh_cidrs = []   # e.g. ["YOUR.PUBLIC.IP.ADDR/32"]
