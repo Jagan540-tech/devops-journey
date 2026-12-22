@@ -1,2 +1,2 @@
 # Changelog
-- v1.0.0: initial release (edited on main)
+- v1.0.0: initial release with /health and /version 
